@@ -1,6 +1,6 @@
 🥤 DevClub Refri - Aplicação Animada com HTML, CSS e JavaScript
 
-Uma interface moderna e animada para apresentação de bebidas e frutas (Morango, Abacate e Laranja), desenvolvida com HTML5, CSS3 avançado e JavaScript Vanilla.
+Uma interface moderna e animada para apresentação de bebidas e frutas (Morango, Abacate e Laranja), desenvolvida com HTML5, CSS3 avançado e JavaScript.
 O projeto conta com um carrossel interativo, transições em Keyframes e alteração dinâmica de temas com variáveis CSS.
 
 ---
